@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Contact</title>
+        <!-- SEO -->
+        <meta name="description" content="Personal Portfolio Page">
+        <meta name="keywords" content="portfolio, personal, my work">
+        <meta name="author" content="Somto David Chiebuka">
+        <meta name="viewport" content="width-device-width, initial-scale=1.0">
+        <!-- CSS LINK -->
+        <link href="home.css" rel="stylesheet">
+        <link href="contact.css" rel="stylesheet">
+        <!-- PAGE FONT LINK -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <!-- FONT AWESOME LINK -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" 
+            integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" 
+            crossorigin="anonymous" referrerpolicy="no-referrer">
+    </head>
+    <body>
+        <header>
+            <!-- NAVIGATION SECTION -->
+            <nav>
+                <div class="logo-container">
+                    <img src="logo-white.png" alt="logo">
+                </div>
+                <div class="page-nav">
+                    <ul>
+                        <li><a href="home.html" alt="Home Page" >Home</a></li>
+                        <li><a target="" alt="About Page" >About</a></li>
+                        <li><a target="" alt="Skills Page" >Skills</a></li>
+                        <li><a href="#" alt="Projects Page" >Projects</a></li>
+                    </ul>
+                </div>
+                <div class="social-container">
+                    <p class="social-handle">
+                        <a href="#" alt="Instagram Logo">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" alt="Tiktok Logo">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                        <a href="#" alt="X Logo">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                    </p>
+                </div>
+            </nav>
+        </header>
+    
+        <article>
+            <!-- FORM SECTION -->
+            <section class="contact-container">
+                <div class="info-container">
+                    <div class="contact-text">
+                        <h2>CONTACT US</h2>
+                    </div>    
+
+                    <form>
+                        <div class="left-side-content">
+                            <br>
+                            <div class="dropdown">
+                                <label for="inquiry">Please select a topic related to your inquiry *</label>
+                                <br>
+                                <select id="inquiry" name="inquiry">
+                                    <option value="" disabled selected>Select an inquiry</option>
+                                    <option value="General Enquiry">General Enquiry</option>
+                                    <option value="Web Development">Web Development</option>
+                                    <option value="Collaboration">Collaboration</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <br>
+
+                            <label for="message">Message *</label>
+                            <br>
+                            <textarea id="message" name="message"></textarea>
+                            <br>
+                        </div>
+
+                        <div class="right-side-content">
+                            <label for="firstname">First Name *</label>
+                            <br>
+                            <input type="text" id="firstname" name="firstname">
+                            <br>
+
+                            <label for="lastname">Last Name *</label>
+                            <br>
+                            <input type="text" id="lastname" name="lastname">
+                            <br>
+
+                            <label for="email">E-mail *</label>
+                            <br>
+                            <input type="email" id="email" name="email">
+                            <br>
+                        </div>
+                        <div class="send-container">
+                            <br>
+                            <input id="form-send" type="submit" value="Submit">
+                            <br>
+                        </div>
+
+                    </form>
+                </div>
+            </section>
+        </article>
+
+        <footer>
+            <!-- FOOTER SECTION -->
+            <div class="footer-content">
+                <p>&copy; 2026  Dave Personal Portfolio. All rights reserved.</p>
+                    <ul class="footer-links">
+                        <li><a href="home.html" alt="Home Page" >Home</a></li>
+                        <li><a target="" alt="About Page" >About</a></li>
+                        <li><a target="" alt="Skills Page" >Skills</a></li>
+                        <li><a href="#" alt="Projects Page" >Projects</a></li>
+                    </ul>
+
+                <p class="footer-handles">
+                    <a href="#" alt="Instagram Logo">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" alt="Tiktok Logo">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                    <a href="#" alt="X Logo">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                </p>
+            </div>
+        </footer>
+
+    </body>
+</html>

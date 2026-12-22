@@ -1,0 +1,80 @@
+.contact-container {
+    background-color: rgb(64, 16, 13);
+    padding: 20px;
+    margin: 90px auto;
+    max-width: 800px;
+    margin-bottom: 40vh;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+
+.contact-text {
+    text-align: center;
+}
+.contact-text h2 {
+    font-size: 18px;
+}
+
+.info-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.right-side-content, .left-side-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.send-container {
+    grid-column: 1/-1;
+    text-align: center;
+}
+
+#form-send {  
+    font-family: "Montserrat", sans-serif;
+    font-size: 17px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+#message {
+    width: 100%;
+    height: 150px;
+    resize: vertical;
+    box-sizing: border-box;
+}
+.dropdown select {
+    width: 100%;
+    padding: 12px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+    .contact-container {
+        margin: 90px 15px 40px;
+        padding: 15px;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+        color: rgb(221, 155, 0);
+    }
+
+    .send-container {
+        grid-column: auto;
+    }
+}
+
