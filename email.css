@@ -1,80 +1,111 @@
-.contact-container {
+
+/* GENERAL STYLING */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(255, 116, 123);
+    font-family: Arial, sans-serif;
+}
+
+/* MAIN EMAIL TABLE */
+
+.email-table {
+    width: 100%;
+    background-color: rgb(255, 116, 123);
+    padding: 30px 10px;
+}
+
+/* EMAIL CONTAINER */
+
+.email-container {
+    width: 600px;
+    max-width: 600px;
+    background-color: white;
+}
+
+/* HEADER SECTION */
+
+.header {
     background-color: rgb(64, 16, 13);
-    padding: 20px;
-    margin: 90px auto;
-    max-width: 800px;
-    margin-bottom: 40vh;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-    border-radius: 8px;
-}
-
-
-.contact-text {
+    color: white;
     text-align: center;
-}
-.contact-text h2 {
-    font-size: 18px;
+    padding: 25px;
 }
 
-.info-container {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
+.header h1 {
+    font-size: 28px;
+    margin: 0;
 }
 
-
-form {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
+.header p {
+    font-size: 13px;
+    color: #cccccc;
 }
 
-.right-side-content, .left-side-content {
-    display: flex;
-    flex-direction: column;
+/* MAIN CONTENT SECTION */
+
+.main-content {
+    padding: 35px;
+    color: #333333;
 }
 
-.send-container {
-    grid-column: 1/-1;
-    text-align: center;
+.main-content h2 {
+    font-size: 30px;
+    color: rgb(64, 16, 13);
 }
 
-#form-send {  
-    font-family: "Montserrat", sans-serif;
-    font-size: 17px;
-    padding-left: 20px;
-    padding-right: 20px;
+.main-content p {
+    font-size: 15px;
+    line-height: 1.7;
 }
-#message {
-    width: 100%;
-    height: 150px;
-    resize: vertical;
-    box-sizing: border-box;
+
+/* PORTFOLIO BUTTON */
+
+.button-container {
+    margin-top: 25px;
 }
-.dropdown select {
-    width: 100%;
-    padding: 12px;
-    font-family: "Montserrat", sans-serif;
+
+.portfolio-button {
+    background-color: rgb(64, 16, 13);
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
     font-size: 14px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    cursor: pointer;
+}
+
+/* FOOTER SECTION */
+
+.footer {
+    background-color: #eeeeee;
+    text-align: center;
+    padding: 25px;
+    color: #555555;
+}
+
+.footer a {
+    color: #222222;
+    text-decoration: none;
+}
+
+.footer p {
+    font-size: 13px;
 }
 
 /* RESPONSIVE DESIGN */
-@media (max-width: 600px) {
-    .contact-container {
-        margin: 90px 15px 40px;
-        padding: 15px;
+
+@media screen and (max-width: 600px) {
+
+    .email-container {
+        width: 100%;
     }
 
-    form {
-        grid-template-columns: 1fr;
-        color: rgb(221, 155, 0);
+    .main-content {
+        padding: 20px;
     }
 
-    .send-container {
-        grid-column: auto;
+    .main-content h2 {
+        font-size: 25px;
     }
+
 }
-
